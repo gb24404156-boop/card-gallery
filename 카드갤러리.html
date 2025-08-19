@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GH.dev - 강아지 카드 갤러리</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 0 20px;
+      font-size: 36px;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 1px 1px 4px #00000050;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      padding: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 300px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      font-size: 24px;
+      color: #4b0082;
+    }
+
+    .card-content p {
+      margin-top: 8px;
+      font-size: 16px;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: white;
+      background-color: #4b0082;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <header>GH.dev - 강아지 친구들</header>
+
+  <section class="gallery">
+    <div class="card">
+      <img src="비숏.jpg" alt="비숑 프리제">
+      <div class="card-content">
+        <h3>시로</h3>
+        <p>비숑 프리제 / 눈처럼 하얀 성격 좋은 강아지</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="웰시코기.jpg" alt="웰시코기">
+      <div class="card-content">
+        <h3>맥스</h3>
+        <p>웰시코기 / 짧은 다리로 열심히 달려요</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="푸들.jpg" alt="푸들">
+      <div class="card-content">
+        <h3>주디</h3>
+        <p>푸들 / 똑똑하고 점잖은 매력쟁이</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2025 GH.dev - Powered by Beom & Hamin</footer>
+
+</body>
+</html>
+
+
+
